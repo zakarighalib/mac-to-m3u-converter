@@ -1,6 +1,6 @@
 # MAC Portal to M3U Converter
 
-A lightweight, pure-Python script that converts closed MAC/Stalker portal architectures into standard `.m3u` IPTV playlist formats. 
+A lightweight, pure-Python script that converts closed MAC/Stalker portal channels architectures into standard `.m3u` IPTV playlist formats. 
 
 This enables you to export your personal, legally authorized IPTV subscriptions and use them in any standard media player (like VLC, QuickTime, or standard Smart TV apps), breaking free from closed-ecosystem generic APK players.
 
